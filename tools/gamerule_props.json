@@ -1,0 +1,260 @@
+[
+ {
+  "name": "CurTime",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_CURTIME"
+ },
+ {
+  "name": "TimeLocked",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_TIMELOCKED"
+ },
+ {
+  "name": "Weather",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_WEATHER"
+ },
+ {
+  "name": "MaxPlayers",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_MAXPLAYERS"
+ },
+ {
+  "name": "BlockDestroy",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_BLOCKDESTROY"
+ },
+ {
+  "name": "BlockPlace",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_BLOCKPLACE"
+ },
+ {
+  "name": "BlockUse",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_BLOCKUSE"
+ },
+ {
+  "name": "GravityFactor",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_GRAVITYFACTOR"
+ },
+ {
+  "name": "CameraDir",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_CAMERA"
+ },
+ {
+  "name": "StartMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_STARTMODE"
+ },
+ {
+  "name": "StartPlayers",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_STARTPLAYERS"
+ },
+ {
+  "name": "TeamNum",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_TEAMNUM"
+ },
+ {
+  "name": "AttackPlayerMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_ATTACKPLAYER"
+ },
+ {
+  "name": "EndTime",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_ENDTIME"
+ },
+ {
+  "name": "EndScore",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_ENDSCORE"
+ },
+ {
+  "name": "ScoreKillPlayer",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SCORE_KILLPLAYER"
+ },
+ {
+  "name": "ScoreKillMob",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SCORE_KILLMOB"
+ },
+ {
+  "name": "ScoreCollectStar",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SCORE_COLLECTSTAR"
+ },
+ {
+  "name": "ReviveMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_REVIVE_MODE"
+ },
+ {
+  "name": "ReviveInvulnerable",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_REVIVE_INVULNERABLE"
+ },
+ {
+  "name": "DisplayName",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_DISPLAY_NAME"
+ },
+ {
+  "name": "WinLoseEndTime",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_ENDTIME_WINLOSE"
+ },
+ {
+  "name": "SaveMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SAVEMODE"
+ },
+ {
+  "name": "KillNotify",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_KILLNOTIFY"
+ },
+ {
+  "name": "BgMusicMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_BGMUSICMODE"
+ },
+ {
+  "name": "MobGen",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_MOBGEN"
+ },
+ {
+  "name": "SpawnPtMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SPAWNPTMODE"
+ },
+ {
+  "name": "MinimapTeams",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_MINIMAP_TEAMS"
+ },
+ {
+  "name": "PlayerDieDrops",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_PLAYERDIE_DROPS"
+ },
+ {
+  "name": "DisplayScore",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_DISPLAY_SCORE"
+ },
+ {
+  "name": "LifeNum",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_LIFE_NUM"
+ },
+ {
+  "name": "ShowSight",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SHOW_SIGHT"
+ },
+ {
+  "name": "ScoreColorChange",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SCORE_COLORCHANGE"
+ },
+ {
+  "name": "GPoisonSwitch",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_GPOISON_SWITCH"
+ },
+ {
+  "name": "GPoisonSafeD0",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_GPOISON_SAFE_D0"
+ },
+ {
+  "name": "GPoisonSafeT0",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_GPOISON_SAFE_T0"
+ },
+ {
+  "name": "AllowMidwayJoin",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_ALLOW_MIDWAYJOIN"
+ },
+ {
+  "name": "LifeNumTeamShare",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_LIFENUM_TEAMSHARE"
+ },
+ {
+  "name": "ViewMode",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SET_VIEWMODE"
+ },
+ {
+  "name": "ViewType",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SET_VIEWTYPE"
+ },
+ {
+  "name": "CountDown",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_COUNTDOWN"
+ },
+ {
+  "name": "ScoreResetRound",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_SCORERESETROUND"
+ },
+ {
+  "name": "ResetScore",
+  "get": true,
+  "set": true,
+  "const": "GMRULE_RESETSCORE"
+ }
+]

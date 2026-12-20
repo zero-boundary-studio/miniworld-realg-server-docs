@@ -1,0 +1,2594 @@
+{
+ "vm_events": [
+  {
+   "vm_event": "Actor.AddBuff",
+   "key": "ActorAddBuff",
+   "component_value": "Actor.AddBuff",
+   "cn": "角色添加 Buff"
+  },
+  {
+   "vm_event": "Actor.AreaIn",
+   "key": "ActorAreaIn",
+   "component_value": "Actor.AreaIn",
+   "cn": "角色进入区域"
+  },
+  {
+   "vm_event": "Actor.AreaOut",
+   "key": "ActorAreaOut",
+   "component_value": "Actor.AreaOut",
+   "cn": "角色离开区域"
+  },
+  {
+   "vm_event": "Actor.Attack",
+   "key": "MobAttack",
+   "component_value": "Actor.Attack",
+   "cn": "生物攻击"
+  },
+  {
+   "vm_event": "Actor.AttackHit",
+   "key": "ActorAttackHit",
+   "component_value": "Actor.AttackHit",
+   "cn": "角色攻击命中"
+  },
+  {
+   "vm_event": "Actor.Beat",
+   "key": "ActorBeat",
+   "component_value": "Actor.Beat",
+   "cn": "角色受击"
+  },
+  {
+   "vm_event": "Actor.BeHurt",
+   "key": "ActorBeHurt",
+   "component_value": "Actor.BeHurt",
+   "cn": "角色被伤害"
+  },
+  {
+   "vm_event": "Actor.ChangeAttr",
+   "key": "ActorChangeAttr",
+   "component_value": "Actor.ChangeAttr",
+   "cn": "角色属性改变"
+  },
+  {
+   "vm_event": "Actor.ChangeMotion",
+   "key": "ActorChangeMotion",
+   "component_value": "Actor.ChangeMotion",
+   "cn": "角色动作改变"
+  },
+  {
+   "vm_event": "Actor.ClickActor",
+   "key": "ActorClickActor",
+   "component_value": "Actor.ClickActor",
+   "cn": "角色点击角色"
+  },
+  {
+   "vm_event": "Actor.Collide",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Actor.Collide.Begin",
+   "key": "ActorCollide",
+   "component_value": "Actor.Collide.Begin",
+   "cn": "角色碰撞"
+  },
+  {
+   "vm_event": "Actor.Create",
+   "key": "ActorCreate",
+   "component_value": "Actor.Create",
+   "cn": "角色创建"
+  },
+  {
+   "vm_event": "Actor.Damage",
+   "key": "ActorDamage",
+   "component_value": "Actor.Damage",
+   "cn": "角色受到伤害"
+  },
+  {
+   "vm_event": "Actor.Die",
+   "key": "ActorDie",
+   "component_value": "Actor.Die",
+   "cn": "角色死亡"
+  },
+  {
+   "vm_event": "Actor.DismountActor",
+   "key": "MobDismountActor",
+   "component_value": "Actor.DismountActor",
+   "cn": "生物下坐骑"
+  },
+  {
+   "vm_event": "Actor.MountActor",
+   "key": "MobMountActor",
+   "component_value": "Actor.MountActor",
+   "cn": "生物骑乘角色"
+  },
+  {
+   "vm_event": "Actor.PickupActor",
+   "key": "ActorPickupActor",
+   "component_value": "Actor.PickupActor",
+   "cn": "角色拾取角色"
+  },
+  {
+   "vm_event": "Actor.Projectile.Hit",
+   "key": "ActorProjectileHit",
+   "component_value": "Actor.Projectile.Hit",
+   "cn": "角色投掷物命中"
+  },
+  {
+   "vm_event": "Actor.RemoveBuff",
+   "key": "ActorRemoveBuff",
+   "component_value": "Actor.RemoveBuff",
+   "cn": "角色移除 Buff"
+  },
+  {
+   "vm_event": "AreaObj.AreaIn",
+   "key": "AreaObjAreaIn",
+   "component_value": "AreaObj.AreaIn",
+   "cn": "区域对象进入区域"
+  },
+  {
+   "vm_event": "AreaObj.AreaOut",
+   "key": "AreaObjAreaOut",
+   "component_value": "AreaObj.AreaOut",
+   "cn": "区域对象离开区域"
+  },
+  {
+   "vm_event": "AreaObj.CollideAreaObj",
+   "key": "AreaObjCollideToAreaObj",
+   "component_value": "AreaObj.CollideAreaObj",
+   "cn": "区域对象碰撞区域对象"
+  },
+  {
+   "vm_event": "AreaObj.CollideDropItem",
+   "key": "AreaObjCollideToDropItem",
+   "component_value": "AreaObj.CollideDropItem",
+   "cn": "区域对象碰撞掉落物"
+  },
+  {
+   "vm_event": "AreaObj.CollideEntity",
+   "key": "AreaObjCollideToEntity",
+   "component_value": "AreaObj.CollideEntity",
+   "cn": "区域对象碰撞实体"
+  },
+  {
+   "vm_event": "AreaObj.CollideMissile",
+   "key": "AreaObjCollideToMissile",
+   "component_value": "AreaObj.CollideMissile",
+   "cn": "区域对象碰撞抛射物"
+  },
+  {
+   "vm_event": "AreaObj.CollideMob",
+   "key": "AreaObjCollideToMob",
+   "component_value": "AreaObj.CollideMob",
+   "cn": "区域对象碰撞生物"
+  },
+  {
+   "vm_event": "AreaObj.CollidePlayer",
+   "key": "AreaObjCollideToPlayer",
+   "component_value": "AreaObj.CollidePlayer",
+   "cn": "区域对象碰撞玩家"
+  },
+  {
+   "vm_event": "AreaObj.Create",
+   "key": "AreaObjCreate",
+   "component_value": "AreaObj.Create",
+   "cn": "区域对象创建"
+  },
+  {
+   "vm_event": "Ator.PlayAnim",
+   "key": "AtorPlayAnim",
+   "component_value": "Ator.PlayAnim",
+   "cn": "角色播放动画"
+  },
+  {
+   "vm_event": "Backpack.ItemChange",
+   "key": "BackpackItemChange",
+   "component_value": "Backpack.ItemChange",
+   "cn": "背包道具变化"
+  },
+  {
+   "vm_event": "Backpack.ItemPutIn",
+   "key": "BackpackItemPutIn",
+   "component_value": "Backpack.ItemPutIn",
+   "cn": "背包放入道具"
+  },
+  {
+   "vm_event": "Backpack.ItemTakeOut",
+   "key": "BackpackItemTakeOut",
+   "component_value": "Backpack.ItemTakeOut",
+   "cn": "背包取出道具"
+  },
+  {
+   "vm_event": "Backpack.ReceiveInitialItems",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Biome.ActorSpawn",
+   "key": "BiomeActorSpawn",
+   "component_value": "Biome.ActorSpawn",
+   "cn": "群系角色生成"
+  },
+  {
+   "vm_event": "Block.Add",
+   "key": "BlockAdd",
+   "component_value": "Block.Add",
+   "cn": "方块添加"
+  },
+  {
+   "vm_event": "Block.BeTouched",
+   "key": "BlockBeTouched",
+   "component_value": "Block.BeTouched",
+   "cn": "方块被触摸"
+  },
+  {
+   "vm_event": "Block.BlockChangeDir",
+   "key": "BlockChangeDir",
+   "component_value": "Block.BlockChangeDir",
+   "cn": "方块改变朝向"
+  },
+  {
+   "vm_event": "Block.ChangeColor",
+   "key": "BlockChangeColor",
+   "component_value": "Block.ChangeColor",
+   "cn": "方块颜色变化"
+  },
+  {
+   "vm_event": "Block.Chunk.ExtraBuild",
+   "key": "BlockChunkExtraBuild",
+   "component_value": "Block.Chunk.ExtraBuild",
+   "cn": "区块额外建造"
+  },
+  {
+   "vm_event": "Block.DestroyBy",
+   "key": "BlockDestroyBy",
+   "component_value": "Block.DestroyBy",
+   "cn": "方块被破坏"
+  },
+  {
+   "vm_event": "Block.Dig.Begin",
+   "key": "BlockDigBegin",
+   "component_value": "Block.Dig.Begin",
+   "cn": "方块开始挖掘"
+  },
+  {
+   "vm_event": "Block.Dig.Cancel",
+   "key": "BlockDigCancel",
+   "component_value": "Block.Dig.Cancel",
+   "cn": "方块取消挖掘"
+  },
+  {
+   "vm_event": "Block.Dig.End",
+   "key": "BlockDigEnd",
+   "component_value": "Block.Dig.End",
+   "cn": "方块挖掘结束"
+  },
+  {
+   "vm_event": "Block.DropModReward",
+   "key": "BlockDropModReward",
+   "component_value": "Block.DropModReward",
+   "cn": "方块掉落插件奖励"
+  },
+  {
+   "vm_event": "Block.Fertilize",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Block.PlaceBy",
+   "key": "BlockPlaceBy",
+   "component_value": "Block.PlaceBy",
+   "cn": "方块被放置"
+  },
+  {
+   "vm_event": "Block.Remove",
+   "key": "BlockRemove",
+   "component_value": "Block.Remove",
+   "cn": "方块移除"
+  },
+  {
+   "vm_event": "Block.Trigger",
+   "key": "BlockTrigger",
+   "component_value": "Block.Trigger",
+   "cn": "方块被触发"
+  },
+  {
+   "vm_event": "BluePrint.BuildBegin",
+   "key": "BluePrintBuildBegin",
+   "component_value": "BluePrint.BuildBegin",
+   "cn": "蓝图开始建造"
+  },
+  {
+   "vm_event": "Build.ActorSpawn",
+   "key": "BuildActorSpawn",
+   "component_value": "Build.ActorSpawn",
+   "cn": "建造角色生成"
+  },
+  {
+   "vm_event": "Build.BaseActorSpawn",
+   "key": "BuildBaseActorSpawn",
+   "component_value": "Build.BaseActorSpawn",
+   "cn": "建造基地角色生成"
+  },
+  {
+   "vm_event": "Build.BaseZombieSpawn",
+   "key": "BuildBaseZombieSpawn",
+   "component_value": "Build.BaseZombieSpawn",
+   "cn": "建造基地僵尸生成"
+  },
+  {
+   "vm_event": "Build.Place",
+   "key": "BuildPlace",
+   "component_value": "Build.Place",
+   "cn": "建造放置"
+  },
+  {
+   "vm_event": "Build.Report",
+   "key": "BuildReport",
+   "component_value": "Build.Report",
+   "cn": "建造上报"
+  },
+  {
+   "vm_event": "Build.ZombieSpawn",
+   "key": "BuildZombieSpawn",
+   "component_value": "Build.ZombieSpawn",
+   "cn": "建造僵尸生成"
+  },
+  {
+   "vm_event": "City.Report",
+   "key": "CityReport",
+   "component_value": "City.Report",
+   "cn": "城池上报"
+  },
+  {
+   "vm_event": "CloudTeleport.MacthRsp",
+   "key": "TeleportMatchRsp",
+   "component_value": "CloudTeleport.MacthRsp",
+   "cn": "云传送匹配响应"
+  },
+  {
+   "vm_event": "Computer.SendOrderEvent",
+   "key": "ComputerSendOrderEvent",
+   "component_value": "Computer.SendOrderEvent",
+   "cn": "计算机发送指令事件"
+  },
+  {
+   "vm_event": "Craft.end",
+   "key": "CraftEnd",
+   "component_value": "Craft.end",
+   "cn": "合成结束"
+  },
+  {
+   "vm_event": "Developer.BuyItem",
+   "key": "DeveloperBuyItem",
+   "component_value": "Developer.BuyItem",
+   "cn": "开发者商店购买道具"
+  },
+  {
+   "vm_event": "DropItem.AreaIn",
+   "key": "DropItemAreaIn",
+   "component_value": "DropItem.AreaIn",
+   "cn": "掉落物进入区域"
+  },
+  {
+   "vm_event": "DropItem.AreaOut",
+   "key": "DropItemAreaOut",
+   "component_value": "DropItem.AreaOut",
+   "cn": "掉落物离开区域"
+  },
+  {
+   "vm_event": "DropItem.CollideAreaObj",
+   "key": "DropItemCollideToAreaObj",
+   "component_value": "DropItem.CollideAreaObj",
+   "cn": "掉落物碰撞区域对象"
+  },
+  {
+   "vm_event": "DropItem.CollideDropItem",
+   "key": "DropItemCollideToDropItem",
+   "component_value": "DropItem.CollideDropItem",
+   "cn": "掉落物碰撞掉落物"
+  },
+  {
+   "vm_event": "DropItem.CollideEntity",
+   "key": "DropItemCollideToEntity",
+   "component_value": "DropItem.CollideEntity",
+   "cn": "掉落物碰撞实体"
+  },
+  {
+   "vm_event": "DropItem.CollideMissile",
+   "key": "DropItemCollideToMissile",
+   "component_value": "DropItem.CollideMissile",
+   "cn": "掉落物碰撞抛射物"
+  },
+  {
+   "vm_event": "DropItem.CollideMob",
+   "key": "DropItemCollideToMob",
+   "component_value": "DropItem.CollideMob",
+   "cn": "掉落物碰撞生物"
+  },
+  {
+   "vm_event": "DropItem.CollidePlayer",
+   "key": "DropItemCollideToPlayer",
+   "component_value": "DropItem.CollidePlayer",
+   "cn": "掉落物碰撞玩家"
+  },
+  {
+   "vm_event": "DropItem.Pickup",
+   "key": "DropItemPickup",
+   "component_value": "DropItem.Pickup",
+   "cn": "掉落物被拾取"
+  },
+  {
+   "vm_event": "Entity.AreaIn",
+   "key": "EntityAreaIn",
+   "component_value": "Entity.AreaIn",
+   "cn": "实体进入区域"
+  },
+  {
+   "vm_event": "Entity.AreaOut",
+   "key": "EntityAreaOut",
+   "component_value": "Entity.AreaOut",
+   "cn": "实体离开区域"
+  },
+  {
+   "vm_event": "Entity.CollideAreaObj",
+   "key": "EntityCollideToAreaObj",
+   "component_value": "Entity.CollideAreaObj",
+   "cn": "实体碰撞区域对象"
+  },
+  {
+   "vm_event": "Entity.CollideDropItem",
+   "key": "EntityCollideToDropItem",
+   "component_value": "Entity.CollideDropItem",
+   "cn": "实体碰撞掉落物"
+  },
+  {
+   "vm_event": "Entity.CollideEntity",
+   "key": "EntityCollideToEntity",
+   "component_value": "Entity.CollideEntity",
+   "cn": "实体碰撞实体"
+  },
+  {
+   "vm_event": "Entity.CollideMissile",
+   "key": "EntityCollideToMissile",
+   "component_value": "Entity.CollideMissile",
+   "cn": "实体碰撞抛射物"
+  },
+  {
+   "vm_event": "Entity.CollideMob",
+   "key": "EntityCollideToMob",
+   "component_value": "Entity.CollideMob",
+   "cn": "实体碰撞生物"
+  },
+  {
+   "vm_event": "Entity.CollidePlayer",
+   "key": "EntityCollideToPlayer",
+   "component_value": "Entity.CollidePlayer",
+   "cn": "实体碰撞玩家"
+  },
+  {
+   "vm_event": "Entity.Create",
+   "key": "EntityCreate",
+   "component_value": "Entity.Create",
+   "cn": "实体创建"
+  },
+  {
+   "vm_event": "Furnace.begin",
+   "key": "FurnaceBegin",
+   "component_value": "Furnace.begin",
+   "cn": "熔炉开始"
+  },
+  {
+   "vm_event": "Furnace.end",
+   "key": "FurnaceEnd",
+   "component_value": "Furnace.end",
+   "cn": "熔炉结束"
+  },
+  {
+   "vm_event": "Game.AnyPlayer.Defeat",
+   "key": "GameAnyPlayerDefeat",
+   "component_value": "Game.AnyPlayer.Defeat",
+   "cn": "任意玩家失败"
+  },
+  {
+   "vm_event": "Game.AnyPlayer.EnterGame",
+   "key": "GameAnyPlayerEnterGame",
+   "component_value": "Game.AnyPlayer.EnterGame",
+   "cn": "任意玩家进入游戏"
+  },
+  {
+   "vm_event": "Game.AnyPlayer.LeaveGame",
+   "key": "GameAnyPlayerLeaveGame",
+   "component_value": "Game.AnyPlayer.LeaveGame",
+   "cn": "任意玩家离开游戏"
+  },
+  {
+   "vm_event": "Game.AnyPlayer.Victory",
+   "key": "GameAnyPlayerVictory",
+   "component_value": "Game.AnyPlayer.Victory",
+   "cn": "任意玩家胜利"
+  },
+  {
+   "vm_event": "Game.CaptureAndUploadScreenshot",
+   "key": "CaptureAndUploadScreenshot",
+   "component_value": "Game.CaptureAndUploadScreenshot",
+   "cn": "截图并上传"
+  },
+  {
+   "vm_event": "Game.End",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Game.Hour",
+   "key": "GameHour",
+   "component_value": "Game.Hour",
+   "cn": "游戏整点"
+  },
+  {
+   "vm_event": "Game.Load",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Game.PayMapShopOrder",
+   "key": "PayMapShopOrder",
+   "component_value": "Game.PayMapShopOrder",
+   "cn": "地图商店订单支付"
+  },
+  {
+   "vm_event": "Game.Run",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Game.RunTime",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Game.Start",
+   "key": "GameStart",
+   "component_value": "GameStart",
+   "cn": "游戏开始"
+  },
+  {
+   "vm_event": "Game.TimeOver",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "GroupWeather.Changed",
+   "key": "GroupWeatherChanged",
+   "component_value": "GroupWeather.Changed",
+   "cn": "天气组变化"
+  },
+  {
+   "vm_event": "Item.AddDuration",
+   "key": "ItemAddDuration",
+   "component_value": "Item.AddDuration",
+   "cn": "道具增加耐久"
+  },
+  {
+   "vm_event": "Item.Create",
+   "key": "ItemCreate",
+   "component_value": "Item.Create",
+   "cn": "道具创建"
+  },
+  {
+   "vm_event": "Item.Damage",
+   "key": "ItemDamage",
+   "component_value": "Item.Damage",
+   "cn": "道具耐久减少"
+  },
+  {
+   "vm_event": "Item.Destroy",
+   "key": "ItemDestroy",
+   "component_value": "Item.Destroy",
+   "cn": "道具销毁"
+  },
+  {
+   "vm_event": "Item.Disappear",
+   "key": "ItemDisappear",
+   "component_value": "Item.Disappear",
+   "cn": "道具消失"
+  },
+  {
+   "vm_event": "Item.DiscardItem",
+   "key": "ItemDiscardItem",
+   "component_value": "Item.DiscardItem",
+   "cn": "道具被丢弃"
+  },
+  {
+   "vm_event": "Item.expend",
+   "key": "ItemExpend",
+   "component_value": "Item.expend",
+   "cn": "道具消耗"
+  },
+  {
+   "vm_event": "Item.Pickup",
+   "key": "ItemPickup",
+   "component_value": "Item.Pickup",
+   "cn": "道具被拾取"
+  },
+  {
+   "vm_event": "ItemTips.Open",
+   "key": "ItemTipsOpen",
+   "component_value": "ItemTips.Open",
+   "cn": "道具提示打开"
+  },
+  {
+   "vm_event": "MainTask.Check",
+   "key": "MainTaskCheck",
+   "component_value": "MainTask.Check",
+   "cn": "主线任务检查"
+  },
+  {
+   "vm_event": "MainTask.Gain",
+   "key": "MainTaskGain",
+   "component_value": "MainTask.Gain",
+   "cn": "主线任务达成"
+  },
+  {
+   "vm_event": "mapservice.notify",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "minitimer.change",
+   "key": "MinitimerChange",
+   "component_value": "minitimer.change",
+   "cn": "小计时器变化"
+  },
+  {
+   "vm_event": "MiNiVip_1",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "MiNiVip_3",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Missile.AreaIn",
+   "key": "MissileAreaIn",
+   "component_value": "Missile.AreaIn",
+   "cn": "抛射物进入区域"
+  },
+  {
+   "vm_event": "Missile.AreaOut",
+   "key": "MissileAreaOut",
+   "component_value": "Missile.AreaOut",
+   "cn": "抛射物离开区域"
+  },
+  {
+   "vm_event": "Missile.CollideAreaObj",
+   "key": "MissileCollideToAreaObj",
+   "component_value": "Missile.CollideAreaObj",
+   "cn": "抛射物碰撞区域对象"
+  },
+  {
+   "vm_event": "Missile.CollideDropItem",
+   "key": "MissileCollideToDropItem",
+   "component_value": "Missile.CollideDropItem",
+   "cn": "抛射物碰撞掉落物"
+  },
+  {
+   "vm_event": "Missile.CollideEntity",
+   "key": "MissileCollideToEntity",
+   "component_value": "Missile.CollideEntity",
+   "cn": "抛射物碰撞实体"
+  },
+  {
+   "vm_event": "Missile.CollideMissile",
+   "key": "MissileCollideToMissile",
+   "component_value": "Missile.CollideMissile",
+   "cn": "抛射物碰撞抛射物"
+  },
+  {
+   "vm_event": "Missile.CollideMob",
+   "key": "MissileCollideToMob",
+   "component_value": "Missile.CollideMob",
+   "cn": "抛射物碰撞生物"
+  },
+  {
+   "vm_event": "Missile.CollidePlayer",
+   "key": "MissileCollideToPlayer",
+   "component_value": "Missile.CollidePlayer",
+   "cn": "抛射物碰撞玩家"
+  },
+  {
+   "vm_event": "Missile.Create",
+   "key": "MissileCreate",
+   "component_value": "Missile.Create",
+   "cn": "抛射物创建"
+  },
+  {
+   "vm_event": "Mob.AttrStateChange",
+   "key": "MobAttrStateChange",
+   "component_value": "Mob.AttrStateChange",
+   "cn": "生物属性状态变化"
+  },
+  {
+   "vm_event": "Mob.BeInteract",
+   "key": "MobBeInteract",
+   "component_value": "Mob.BeInteract",
+   "cn": "生物被交互"
+  },
+  {
+   "vm_event": "Mob.CollideAreaObj",
+   "key": "MobCollideToAreaObj",
+   "component_value": "Mob.CollideAreaObj",
+   "cn": "生物碰撞区域对象"
+  },
+  {
+   "vm_event": "Mob.CollideDropItem",
+   "key": "MobCollideToDropItem",
+   "component_value": "Mob.CollideDropItem",
+   "cn": "生物碰撞掉落物"
+  },
+  {
+   "vm_event": "Mob.CollideEntity",
+   "key": "MobCollideToEntity",
+   "component_value": "Mob.CollideEntity",
+   "cn": "生物碰撞实体"
+  },
+  {
+   "vm_event": "Mob.CollideMissile",
+   "key": "MobCollideToMissile",
+   "component_value": "Mob.CollideMissile",
+   "cn": "生物碰撞抛射物"
+  },
+  {
+   "vm_event": "Mob.CollideMob",
+   "key": "MobCollideToMob",
+   "component_value": "Mob.CollideMob",
+   "cn": "生物碰撞生物"
+  },
+  {
+   "vm_event": "Mob.CollidePlayer",
+   "key": "MobCollideToPlayer",
+   "component_value": "Mob.CollidePlayer",
+   "cn": "生物碰撞玩家"
+  },
+  {
+   "vm_event": "Mob.ModelChange",
+   "key": "MobModelChange",
+   "component_value": "Mob.ModelChange",
+   "cn": "生物模型改变"
+  },
+  {
+   "vm_event": "Mob.MotionStateChange",
+   "key": "MobMotionStateChange",
+   "component_value": "Mob.MotionStateChange",
+   "cn": "生物动作状态变化"
+  },
+  {
+   "vm_event": "Obj.BeTouched",
+   "key": "ObjBeTouched",
+   "component_value": "Obj.BeTouched",
+   "cn": "对象被触摸"
+  },
+  {
+   "vm_event": "Object.Attack",
+   "key": "ActorAttack",
+   "component_value": "Object.Attack",
+   "cn": "角色攻击"
+  },
+  {
+   "vm_event": "ObsBluePrint.BuildBegin",
+   "key": "ObsBluePrintBuildBegin",
+   "component_value": "ObsBluePrint.BuildBegin",
+   "cn": "个人蓝图开始建造"
+  },
+  {
+   "vm_event": "ObsBluePrint.BuildEnd",
+   "key": "ObsBluePrintBuildEnd",
+   "component_value": "ObsBluePrint.BuildEnd",
+   "cn": "个人蓝图建造结束"
+  },
+  {
+   "vm_event": "ObsBluePrint.Loaded",
+   "key": "ObsBluePrintLoaded",
+   "component_value": "ObsBluePrint.Loaded",
+   "cn": "个人蓝图加载完成"
+  },
+  {
+   "vm_event": "ObsBluePrint.UnLoaded",
+   "key": "ObsBluePrintUnLoaded",
+   "component_value": "ObsBluePrint.UnLoaded",
+   "cn": "个人蓝图卸载"
+  },
+  {
+   "vm_event": "Particle.Entity.OnCreate",
+   "key": "ParticleEntityOnCreate",
+   "component_value": "Particle.Entity.OnCreate",
+   "cn": "粒子实体创建"
+  },
+  {
+   "vm_event": "Particle.Item.OnCreate",
+   "key": "ParticleItemOnCreate",
+   "component_value": "Particle.Item.OnCreate",
+   "cn": "粒子道具创建"
+  },
+  {
+   "vm_event": "Particle.Mob.OnCreate",
+   "key": "ParticleMobOnCreate",
+   "component_value": "Particle.Mob.OnCreate",
+   "cn": "粒子生物创建"
+  },
+  {
+   "vm_event": "Particle.Object.OnCreate",
+   "key": "ParticleObjectOnCreate",
+   "component_value": "Particle.Object.OnCreate",
+   "cn": "粒子对象创建"
+  },
+  {
+   "vm_event": "Particle.Player.OnCreate",
+   "key": "ParticlePlayerOnCreate",
+   "component_value": "Particle.Player.OnCreate",
+   "cn": "粒子玩家创建"
+  },
+  {
+   "vm_event": "Particle.Pos.OnCreate",
+   "key": "ParticlePosOnCreate",
+   "component_value": "Particle.Pos.OnCreate",
+   "cn": "粒子坐标创建"
+  },
+  {
+   "vm_event": "Particle.Projectile.OnCreate",
+   "key": "ParticleProjectileOnCreate",
+   "component_value": "Particle.Projectile.OnCreate",
+   "cn": "粒子投掷物创建"
+  },
+  {
+   "vm_event": "Planet.Created",
+   "key": "PlanetCreated",
+   "component_value": "Planet.Created",
+   "cn": "星球创建"
+  },
+  {
+   "vm_event": "Player.AddBuff",
+   "key": "PlayerAddBuff",
+   "component_value": "Player.AddBuff",
+   "cn": "玩家添加 Buff"
+  },
+  {
+   "vm_event": "Player.AddItem",
+   "key": "PlayerAddItem",
+   "component_value": "Player.AddItem",
+   "cn": "玩家获得道具"
+  },
+  {
+   "vm_event": "Player.AnimFinish",
+   "key": "PlayerAnimFinish",
+   "component_value": "Player.AnimFinish",
+   "cn": "玩家动画播放完成"
+  },
+  {
+   "vm_event": "Player.AreaIn",
+   "key": "PlayerAreaIn",
+   "component_value": "Player.AreaIn",
+   "cn": "玩家进入区域"
+  },
+  {
+   "vm_event": "Player.AreaOut",
+   "key": "PlayerAreaOut",
+   "component_value": "Player.AreaOut",
+   "cn": "玩家离开区域"
+  },
+  {
+   "vm_event": "Player.Attack",
+   "key": "PlayerAttack",
+   "component_value": "Player.Attack",
+   "cn": "玩家攻击"
+  },
+  {
+   "vm_event": "Player.AttackHit",
+   "key": "PlayerAttackHit",
+   "component_value": "Player.AttackHit",
+   "cn": "玩家攻击命中"
+  },
+  {
+   "vm_event": "Player.AttrStateChange",
+   "key": "PlayerAttrStateChange",
+   "component_value": "Player.AttrStateChange",
+   "cn": "玩家属性状态变化"
+  },
+  {
+   "vm_event": "Player.BackPackAddItem",
+   "key": "PlayerBackPackAddItem",
+   "component_value": "Player.BackPackAddItem",
+   "cn": "玩家背包添加道具"
+  },
+  {
+   "vm_event": "Player.BackPackChange",
+   "key": "PlayerBackPackChange",
+   "component_value": "Player.BackPackChange",
+   "cn": "玩家背包变化"
+  },
+  {
+   "vm_event": "Player.BackPackRemItem",
+   "key": "PlayerBackPackRemItem",
+   "component_value": "Player.BackPackRemItem",
+   "cn": "玩家背包移除道具"
+  },
+  {
+   "vm_event": "Player.BeHurt",
+   "key": "PlayerBeHurt",
+   "component_value": "Player.BeHurt",
+   "cn": "玩家被伤害"
+  },
+  {
+   "vm_event": "Player.ChangeAttr",
+   "key": "PlayerChangeAttr",
+   "component_value": "Player.ChangeAttr",
+   "cn": "玩家属性改变"
+  },
+  {
+   "vm_event": "Player.ChangeCoin",
+   "key": "PlayerChangeCoin",
+   "component_value": "Player.ChangeCoin",
+   "cn": "玩家货币变化"
+  },
+  {
+   "vm_event": "Player.ChargeItem.Begin",
+   "key": "PlayerChargeItemBegin",
+   "component_value": "Player.ChargeItem.Begin",
+   "cn": "玩家开始蓄力道具"
+  },
+  {
+   "vm_event": "Player.ChargeItem.End",
+   "key": "PlayerChargeItemEnd",
+   "component_value": "Player.ChargeItem.End",
+   "cn": "玩家蓄力道具结束"
+  },
+  {
+   "vm_event": "Player.ClickActor",
+   "key": "PlayerClickActor",
+   "component_value": "Player.ClickActor",
+   "cn": "玩家点击角色"
+  },
+  {
+   "vm_event": "Player.ClickBlock",
+   "key": "PlayerClickBlock",
+   "component_value": "Player.ClickBlock",
+   "cn": "玩家点击方块"
+  },
+  {
+   "vm_event": "Player.ClickDropItem",
+   "key": "PlayerClickDropItem",
+   "component_value": "Player.ClickDropItem",
+   "cn": "玩家点击掉落物"
+  },
+  {
+   "vm_event": "Player.ClickEntity",
+   "key": "PlayerClickEntity",
+   "component_value": "Player.ClickEntity",
+   "cn": "玩家点击实体"
+  },
+  {
+   "vm_event": "Player.ClickMob",
+   "key": "PlayerClickMob",
+   "component_value": "Player.ClickMob",
+   "cn": "玩家点击生物"
+  },
+  {
+   "vm_event": "Player.ClickPlayer",
+   "key": "PlayerClickPlayer",
+   "component_value": "Player.ClickPlayer",
+   "cn": "玩家点击玩家"
+  },
+  {
+   "vm_event": "Player.ClickProjectile",
+   "key": "PlayerClickProjectile",
+   "component_value": "Player.ClickProjectile",
+   "cn": "玩家点击投掷物"
+  },
+  {
+   "vm_event": "Player.CloseInnerView",
+   "key": "PlayerCloseInnerView",
+   "component_value": "Player.CloseInnerView",
+   "cn": "玩家关闭内嵌界面"
+  },
+  {
+   "vm_event": "Player.Collide",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Player.Collide.Begin",
+   "key": "PlayerCollide",
+   "component_value": "Player.Collide.Begin",
+   "cn": "玩家碰撞"
+  },
+  {
+   "vm_event": "Player.CollideAreaObj",
+   "key": "PlayerCollideToAreaObj",
+   "component_value": "Player.CollideAreaObj",
+   "cn": "玩家碰撞区域对象"
+  },
+  {
+   "vm_event": "Player.CollideDropItem",
+   "key": "PlayerCollideToDropItem",
+   "component_value": "Player.CollideDropItem",
+   "cn": "玩家碰撞掉落物"
+  },
+  {
+   "vm_event": "Player.CollideEntity",
+   "key": "PlayerCollideToEntity",
+   "component_value": "Player.CollideEntity",
+   "cn": "玩家碰撞实体"
+  },
+  {
+   "vm_event": "Player.CollideMissile",
+   "key": "PlayerCollideToMissile",
+   "component_value": "Player.CollideMissile",
+   "cn": "玩家碰撞抛射物"
+  },
+  {
+   "vm_event": "Player.CollideMob",
+   "key": "PlayerCollideToMob",
+   "component_value": "Player.CollideMob",
+   "cn": "玩家碰撞生物"
+  },
+  {
+   "vm_event": "Player.CollidePlayer",
+   "key": "PlayerCollideToPlayer",
+   "component_value": "Player.CollidePlayer",
+   "cn": "玩家碰撞玩家"
+  },
+  {
+   "vm_event": "Player.ConsumeItem",
+   "key": "PlayerConsumeItem",
+   "component_value": "Player.ConsumeItem",
+   "cn": "玩家消耗道具"
+  },
+  {
+   "vm_event": "Player.DamageActor",
+   "key": "PlayerDamageActor",
+   "component_value": "Player.DamageActor",
+   "cn": "玩家伤害角色"
+  },
+  {
+   "vm_event": "Player.DefeatActor",
+   "key": "PlayerDefeatActor",
+   "component_value": "Player.DefeatActor",
+   "cn": "玩家击败角色"
+  },
+  {
+   "vm_event": "Player.Die",
+   "key": "PlayerDie",
+   "component_value": "Player.Die",
+   "cn": "玩家死亡"
+  },
+  {
+   "vm_event": "Player.DiscardItem",
+   "key": "PlayerDiscardItem",
+   "component_value": "Player.DiscardItem",
+   "cn": "玩家丢弃道具"
+  },
+  {
+   "vm_event": "Player.DismountActor",
+   "key": "PlayerDismountActor",
+   "component_value": "Player.DismountActor",
+   "cn": "玩家下坐骑"
+  },
+  {
+   "vm_event": "Player.EnterPlanet",
+   "key": "PlayerEnterPlanet",
+   "component_value": "Player.EnterPlanet",
+   "cn": "玩家进入星球"
+  },
+  {
+   "vm_event": "Player.EquipAddItem",
+   "key": "PlayerEquipAddItem",
+   "component_value": "Player.EquipAddItem",
+   "cn": "玩家装备栏添加道具"
+  },
+  {
+   "vm_event": "Player.EquipChange",
+   "key": "PlayerEquipChange",
+   "component_value": "Player.EquipChange",
+   "cn": "玩家装备变化"
+  },
+  {
+   "vm_event": "Player.EquipOff",
+   "key": "PlayerEquipOff",
+   "component_value": "Player.EquipOff",
+   "cn": "玩家卸下装备"
+  },
+  {
+   "vm_event": "Player.EquipOn",
+   "key": "PlayerEquipOn",
+   "component_value": "Player.EquipOn",
+   "cn": "玩家穿戴装备"
+  },
+  {
+   "vm_event": "Player.EquipRemItem",
+   "key": "PlayerEquipRemItem",
+   "component_value": "Player.EquipRemItem",
+   "cn": "玩家装备栏移除道具"
+  },
+  {
+   "vm_event": "Player.GunAction",
+   "key": "PlayerGunAction",
+   "component_value": "Player.GunAction",
+   "cn": "玩家枪械动作"
+  },
+  {
+   "vm_event": "Player.Init",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Player.InputContent",
+   "key": "PlayerInputContent",
+   "component_value": "Player.InputContent",
+   "cn": "玩家输入内容"
+  },
+  {
+   "vm_event": "Player.InputKeyClick",
+   "key": "PlayerInputKeyClick",
+   "component_value": "Player.InputKeyClick",
+   "cn": "玩家按键点击"
+  },
+  {
+   "vm_event": "Player.InputKeyDown",
+   "key": "PlayerInputKeyDown",
+   "component_value": "Player.InputKeyDown",
+   "cn": "玩家按键按下"
+  },
+  {
+   "vm_event": "Player.InputKeyOnPress",
+   "key": "PlayerInputKeyOnPress",
+   "component_value": "Player.InputKeyOnPress",
+   "cn": "玩家按键按住"
+  },
+  {
+   "vm_event": "Player.InputKeyUp",
+   "key": "PlayerInputKeyUp",
+   "component_value": "Player.InputKeyUp",
+   "cn": "玩家按键抬起"
+  },
+  {
+   "vm_event": "Player.InvateFriend",
+   "key": "PlayerInvateFriend",
+   "component_value": "Player.InvateFriend",
+   "cn": "玩家邀请好友"
+  },
+  {
+   "vm_event": "Player.JoinTeam",
+   "key": "",
+   "component_value": "",
+   "cn": ""
+  },
+  {
+   "vm_event": "Player.LeavePlanet",
+   "key": "PlayerLeavePlanet",
+   "component_value": "Player.LeavePlanet",
+   "cn": "玩家离开星球"
+  },
+  {
+   "vm_event": "Player.LevelModelUpgrade",
+   "key": "PlayerLevelModelUpgrade",
+   "component_value": "Player.LevelModelUpgrade",
+   "cn": "玩家等级模型升级"
+  },
+  {
+   "vm_event": "Player.ModelChange",
+   "key": "PlayerModelChange",
+   "component_value": "Player.ModelChange",
+   "cn": "玩家模型改变"
+  },
+  {
+   "vm_event": "Player.MotionStateChange",
+   "key": "PlayerMotionStateChange",
+   "component_value": "Player.MotionStateChange",
+   "cn": "玩家动作状态变化"
+  },
+  {
+   "vm_event": "Player.MotionStateChangeEnd",
+   "key": "PlayerMotionStateChangeEnd",
+   "component_value": "Player.MotionStateChangeEnd",
+   "cn": "玩家动作状态变化结束"
+  },
+  {
+   "vm_event": "Player.MountActor",
+   "key": "PlayerMountActor",
+   "component_value": "Player.MountActor",
+   "cn": "玩家骑乘角色"
+  },
+  {
+   "vm_event": "Player.MoveOneBlockSize",
+   "key": "PlayerMoveOneBlockSize",
+   "component_value": "Player.MoveOneBlockSize",
+   "cn": "玩家移动一格"
+  },
+  {
+   "vm_event": "Player.NewInputContent",
+   "key": "PlayerNewInputContent",
+   "component_value": "Player.NewInputContent",
+   "cn": "玩家新输入内容"
+  },
+  {
+   "vm_event": "Player.OpenInnerView",
+   "key": "PlayerOpenInnerView",
+   "component_value": "Player.OpenInnerView",
+   "cn": "玩家打开内嵌界面"
+  },
+  {
+   "vm_event": "Player.PickUpItem",
+   "key": "PlayerPickUpItem",
+   "component_value": "Player.PickUpItem",
+   "cn": "玩家拾取道具"
+  },
+  {
+   "vm_event": "Player.PlayAction",
+   "key": "PlayerPlayAction",
+   "component_value": "Player.PlayAction",
+   "cn": "玩家播放动作"
+  },
+  {
+   "vm_event": "Player.RemoveBuff",
+   "key": "PlayerRemoveBuff",
+   "component_value": "Player.RemoveBuff",
+   "cn": "玩家移除 Buff"
+  },
+  {
+   "vm_event": "Player.Revive",
+   "key": "PlayerRevive",
+   "component_value": "Player.Revive",
+   "cn": "玩家复活"
+  },
+  {
+   "vm_event": "Player.SaveSkinSeat",
+   "key": "PlayerSaveSkinSeat",
+   "component_value": "Player.SaveSkinSeat",
+   "cn": "玩家保存皮肤座位"
+  },
+  {
+   "vm_event": "Player.SelectShortcut",
+   "key": "PlayerSelectShortcut",
+   "component_value": "Player.SelectShortcut",
+   "cn": "玩家切换快捷栏"
+  },
+  {
+   "vm_event": "Player.ShortcutAddItem",
+   "key": "PlayerShortcutAddItem",
+   "component_value": "Player.ShortcutAddItem",
+   "cn": "玩家快捷栏添加道具"
+  },
+  {
+   "vm_event": "Player.ShortcutChange",
+   "key": "PlayerShortcutChange",
+   "component_value": "Player.ShortcutChange",
+   "cn": "玩家快捷栏变化"
+  },
+  {
+   "vm_event": "Player.ShortcutRemItem",
+   "key": "PlayerShortcutRemItem",
+   "component_value": "Player.ShortcutRemItem",
+   "cn": "玩家快捷栏移除道具"
+  },
+  {
+   "vm_event": "Player.TouchBlock",
+   "key": "PlayerTouchBlock",
+   "component_value": "Player.TouchBlock",
+   "cn": "玩家触摸方块"
+  },
+  {
+   "vm_event": "Player.TouchObj",
+   "key": "PlayerTouchObj",
+   "component_value": "Player.TouchObj",
+   "cn": "玩家触摸对象"
+  },
+  {
+   "vm_event": "Player.UseBullet",
+   "key": "PlayerUseBullet",
+   "component_value": "Player.UseBullet",
+   "cn": "玩家使用子弹"
+  },
+  {
+   "vm_event": "Player.UseGiftPack",
+   "key": "PlayerUseGiftPack",
+   "component_value": "Player.UseGiftPack",
+   "cn": "玩家使用礼包"
+  },
+  {
+   "vm_event": "Player.UseItem",
+   "key": "PlayerUseItem",
+   "component_value": "Player.UseItem",
+   "cn": "玩家使用道具"
+  },
+  {
+   "vm_event": "Plot.begin",
+   "key": "PlotBegin",
+   "component_value": "Plot.begin",
+   "cn": "剧情开始"
+  },
+  {
+   "vm_event": "Plot.end",
+   "key": "PlotEnd",
+   "component_value": "Plot.end",
+   "cn": "剧情结束"
+  },
+  {
+   "vm_event": "Projectile.Hit.AreaObj",
+   "key": "ProjectileHitAreaObj",
+   "component_value": "Projectile.Hit.AreaObj",
+   "cn": "投掷物击中区域对象"
+  },
+  {
+   "vm_event": "Projectile.Hit.Block",
+   "key": "ProjectileHitBlock",
+   "component_value": "Projectile.Hit.Block",
+   "cn": "投掷物击中方块"
+  },
+  {
+   "vm_event": "Projectile.Hit.Entity",
+   "key": "ProjectileHitEntity",
+   "component_value": "Projectile.Hit.Entity",
+   "cn": "投掷物击中实体"
+  },
+  {
+   "vm_event": "Projectile.Hit.Item",
+   "key": "ProjectileHitItem",
+   "component_value": "Projectile.Hit.Item",
+   "cn": "投掷物击中道具"
+  },
+  {
+   "vm_event": "Projectile.Hit.Mob",
+   "key": "ProjectileHitMob",
+   "component_value": "Projectile.Hit.Mob",
+   "cn": "投掷物击中生物"
+  },
+  {
+   "vm_event": "Projectile.Hit.Player",
+   "key": "ProjectileHitPlayer",
+   "component_value": "Projectile.Hit.Player",
+   "cn": "投掷物击中玩家"
+  },
+  {
+   "vm_event": "Projectile.Hit.Proj",
+   "key": "ProjectileHitProj",
+   "component_value": "Projectile.Hit.Proj",
+   "cn": "投掷物击中投掷物"
+  },
+  {
+   "vm_event": "QQMusic.PlayBegin",
+   "key": "QQMusicPlayBegin",
+   "component_value": "QQMusic.PlayBegin",
+   "cn": "QQ 音乐开始播放"
+  },
+  {
+   "vm_event": "Summoner.CheckSummoner",
+   "key": "CheckSummoner",
+   "component_value": "Summoner.CheckSummoner",
+   "cn": "召唤物检查"
+  },
+  {
+   "vm_event": "Task.Update",
+   "key": "TaskUpdate",
+   "component_value": "Task.Update",
+   "cn": "任务更新"
+  },
+  {
+   "vm_event": "Timeline.Start",
+   "key": "TimelineStart",
+   "component_value": "Timeline.Start",
+   "cn": "时间轴开始"
+  },
+  {
+   "vm_event": "Timeline.Stop",
+   "key": "TimelineStop",
+   "component_value": "Timeline.Stop",
+   "cn": "时间轴停止"
+  },
+  {
+   "vm_event": "TLFrameEvent.ActorSpawn",
+   "key": "TLEventActorSpawn",
+   "component_value": "TLFrameEvent.ActorSpawn",
+   "cn": "时间轴事件角色生成"
+  },
+  {
+   "vm_event": "UI.Button.Click",
+   "key": "UIBtnClick",
+   "component_value": "UI.Button.Click",
+   "cn": "界面按钮点击（旧）"
+  },
+  {
+   "vm_event": "UI.Button.Click<1>",
+   "key": "UIBtnClick",
+   "component_value": "UI.Button.Click",
+   "cn": "界面按钮点击（旧）"
+  },
+  {
+   "vm_event": "UI.Button.LongPress",
+   "key": "UIButtonLongPress",
+   "component_value": "UI.Button.LongPress",
+   "cn": "界面按钮长按"
+  },
+  {
+   "vm_event": "UI.Button.NewClick",
+   "key": "UIButtonClick",
+   "component_value": "UI.Button.NewClick",
+   "cn": "界面按钮点击"
+  },
+  {
+   "vm_event": "UI.Button.TouchBegin",
+   "key": "UIButtonTouchBegin",
+   "component_value": "UI.Button.TouchBegin",
+   "cn": "界面按钮触摸开始"
+  },
+  {
+   "vm_event": "UI.Button.TouchBegin<1>",
+   "key": "UIButtonTouchBegin",
+   "component_value": "UI.Button.TouchBegin",
+   "cn": "界面按钮触摸开始"
+  },
+  {
+   "vm_event": "UI.Button.TouchEnd",
+   "key": "UIButtonTouchEnd",
+   "component_value": "UI.Button.TouchEnd",
+   "cn": "界面按钮触摸结束"
+  },
+  {
+   "vm_event": "UI.Container.Activity",
+   "key": "UIContainerActivity",
+   "component_value": "UI.Container.Activity",
+   "cn": "界面容器激活"
+  },
+  {
+   "vm_event": "UI.Container.Press",
+   "key": "UIContainerPress",
+   "component_value": "UI.Container.Press",
+   "cn": "界面容器按下"
+  },
+  {
+   "vm_event": "UI.Container.Release",
+   "key": "UIContainerRelease",
+   "component_value": "UI.Container.Release",
+   "cn": "界面容器释放"
+  },
+  {
+   "vm_event": "UI.GLoader3D.LongPress",
+   "key": "UIGLoader3DLongPress",
+   "component_value": "UI.GLoader3D.LongPress",
+   "cn": "3D 装载器长按"
+  },
+  {
+   "vm_event": "UI.GLoader3D.NewClick",
+   "key": "UIGLoader3DTouchClick",
+   "component_value": "UI.GLoader3D.NewClick",
+   "cn": "3D 装载器点击"
+  },
+  {
+   "vm_event": "UI.GLoader3D.TouchBegin",
+   "key": "UIGLoader3DTouchBegin",
+   "component_value": "UI.GLoader3D.TouchBegin",
+   "cn": "3D 装载器触摸开始"
+  },
+  {
+   "vm_event": "UI.GLoader3D.TouchEnd",
+   "key": "UIGLoader3DTouchEnd",
+   "component_value": "UI.GLoader3D.TouchEnd",
+   "cn": "3D 装载器触摸结束"
+  },
+  {
+   "vm_event": "UI.Grid.Click",
+   "key": "UIGridClick",
+   "component_value": "UI.Grid.Click",
+   "cn": "界面格子点击"
+  },
+  {
+   "vm_event": "UI.Hide",
+   "key": "UIHide",
+   "component_value": "UI.Hide",
+   "cn": "界面隐藏"
+  },
+  {
+   "vm_event": "UI.LostFocus",
+   "key": "UILostFocus",
+   "component_value": "UI.LostFocus",
+   "cn": "界面失去焦点"
+  },
+  {
+   "vm_event": "UI.LostFocus<1>",
+   "key": "UILostFocus",
+   "component_value": "UI.LostFocus",
+   "cn": "界面失去焦点"
+  },
+  {
+   "vm_event": "UI.ScrollPane.ScrollEnd",
+   "key": "UIScrollPaneScrollEnd",
+   "component_value": "UI.ScrollPane.ScrollEnd",
+   "cn": "滚动面板滚动结束"
+  },
+  {
+   "vm_event": "UI.ScrollPane.TouchBegin",
+   "key": "UIScrollPaneTouchBegin",
+   "component_value": "UI.ScrollPane.TouchBegin",
+   "cn": "滚动面板触摸开始"
+  },
+  {
+   "vm_event": "UI.ScrollPane.TouchEnd",
+   "key": "UIScrollPaneTouchEnd",
+   "component_value": "UI.ScrollPane.TouchEnd",
+   "cn": "滚动面板触摸结束"
+  },
+  {
+   "vm_event": "UI.Show",
+   "key": "UIShow",
+   "component_value": "UI.Show",
+   "cn": "界面显示"
+  },
+  {
+   "vm_event": "UI.SpineComplete",
+   "key": "UISpineComplete",
+   "component_value": "UI.SpineComplete",
+   "cn": "界面骨骼动画完成"
+  },
+  {
+   "vm_event": "Weather.Changed",
+   "key": "WeatherChanged",
+   "component_value": "Weather.Changed",
+   "cn": "天气变化"
+  }
+ ],
+ "enum": {
+  "ActorAddBuff": {
+   "value": "Actor.AddBuff",
+   "cn": "🔵 角色添加 Buff"
+  },
+  "ActorAreaIn": {
+   "value": "Actor.AreaIn",
+   "cn": "🔵 角色进入区域"
+  },
+  "ActorAreaOut": {
+   "value": "Actor.AreaOut",
+   "cn": "🔵 角色离开区域"
+  },
+  "ActorAttack": {
+   "value": "Object.Attack",
+   "cn": "🔵 角色攻击"
+  },
+  "ActorAttackHit": {
+   "value": "Actor.AttackHit",
+   "cn": "🔵 角色攻击命中"
+  },
+  "ActorBeHurt": {
+   "value": "Actor.BeHurt",
+   "cn": "🔵 角色被伤害"
+  },
+  "ActorBeat": {
+   "value": "Actor.Beat",
+   "cn": "🔵 角色受击"
+  },
+  "ActorChangeAttr": {
+   "value": "Actor.ChangeAttr",
+   "cn": "🔵 角色属性改变"
+  },
+  "ActorChangeMotion": {
+   "value": "Actor.ChangeMotion",
+   "cn": "🔵 角色动作改变"
+  },
+  "ActorClickActor": {
+   "value": "Actor.ClickActor",
+   "cn": "🔵 角色点击角色"
+  },
+  "ActorCollide": {
+   "value": "Actor.Collide.Begin",
+   "cn": "🔵 角色碰撞"
+  },
+  "ActorCreate": {
+   "value": "Actor.Create",
+   "cn": "🔵 角色创建"
+  },
+  "ActorDamage": {
+   "value": "Actor.Damage",
+   "cn": "🔵 角色受到伤害"
+  },
+  "ActorDie": {
+   "value": "Actor.Die",
+   "cn": "🔵 角色死亡"
+  },
+  "ActorPickupActor": {
+   "value": "Actor.PickupActor",
+   "cn": "🔵 角色拾取角色"
+  },
+  "ActorProjectileHit": {
+   "value": "Actor.Projectile.Hit",
+   "cn": "🔵 角色投掷物命中"
+  },
+  "ActorRemoveBuff": {
+   "value": "Actor.RemoveBuff",
+   "cn": "🔵 角色移除 Buff"
+  },
+  "AreaObjAreaIn": {
+   "value": "AreaObj.AreaIn",
+   "cn": "🔵 区域对象进入区域"
+  },
+  "AreaObjAreaOut": {
+   "value": "AreaObj.AreaOut",
+   "cn": "🔵 区域对象离开区域"
+  },
+  "AreaObjCollideToAreaObj": {
+   "value": "AreaObj.CollideAreaObj",
+   "cn": "🔵 区域对象碰撞区域对象"
+  },
+  "AreaObjCollideToDropItem": {
+   "value": "AreaObj.CollideDropItem",
+   "cn": "🔵 区域对象碰撞掉落物"
+  },
+  "AreaObjCollideToEntity": {
+   "value": "AreaObj.CollideEntity",
+   "cn": "🔵 区域对象碰撞实体"
+  },
+  "AreaObjCollideToMissile": {
+   "value": "AreaObj.CollideMissile",
+   "cn": "🔵 区域对象碰撞抛射物"
+  },
+  "AreaObjCollideToMob": {
+   "value": "AreaObj.CollideMob",
+   "cn": "🔵 区域对象碰撞生物"
+  },
+  "AreaObjCollideToPlayer": {
+   "value": "AreaObj.CollidePlayer",
+   "cn": "🔵 区域对象碰撞玩家"
+  },
+  "AreaObjCreate": {
+   "value": "AreaObj.Create",
+   "cn": "🔵 区域对象创建"
+  },
+  "AtorPlayAnim": {
+   "value": "Ator.PlayAnim",
+   "cn": "🔵 角色播放动画"
+  },
+  "BackpackItemChange": {
+   "value": "Backpack.ItemChange",
+   "cn": "🔵 背包道具变化"
+  },
+  "BackpackItemPutIn": {
+   "value": "Backpack.ItemPutIn",
+   "cn": "🔵 背包放入道具"
+  },
+  "BackpackItemTakeOut": {
+   "value": "Backpack.ItemTakeOut",
+   "cn": "🔵 背包取出道具"
+  },
+  "BiomeActorSpawn": {
+   "value": "Biome.ActorSpawn",
+   "cn": "🔵 群系角色生成"
+  },
+  "BlockAdd": {
+   "value": "Block.Add",
+   "cn": "🔵 方块添加"
+  },
+  "BlockBeTouched": {
+   "value": "Block.BeTouched",
+   "cn": "🔵 方块被触摸"
+  },
+  "BlockChangeColor": {
+   "value": "Block.ChangeColor",
+   "cn": "🔵 方块颜色变化"
+  },
+  "BlockChangeDir": {
+   "value": "Block.BlockChangeDir",
+   "cn": "🔵 方块改变朝向"
+  },
+  "BlockChunkExtraBuild": {
+   "value": "Block.Chunk.ExtraBuild",
+   "cn": "🔵 区块额外建造"
+  },
+  "BlockContainerChange": {
+   "value": "Backpack.ItemChange",
+   "cn": "🔵 方块容器内容变化"
+  },
+  "BlockContainerPutIn": {
+   "value": "Backpack.ItemPutIn",
+   "cn": "🔵 方块容器放入道具"
+  },
+  "BlockContainerTakeOut": {
+   "value": "Backpack.ItemTakeOut",
+   "cn": "🔵 方块容器取出道具"
+  },
+  "BlockDestroyBy": {
+   "value": "Block.DestroyBy",
+   "cn": "🔵 方块被破坏"
+  },
+  "BlockDigBegin": {
+   "value": "Block.Dig.Begin",
+   "cn": "🔵 方块开始挖掘"
+  },
+  "BlockDigCancel": {
+   "value": "Block.Dig.Cancel",
+   "cn": "🔵 方块取消挖掘"
+  },
+  "BlockDigEnd": {
+   "value": "Block.Dig.End",
+   "cn": "🔵 方块挖掘结束"
+  },
+  "BlockDropModReward": {
+   "value": "Block.DropModReward",
+   "cn": "🔵 方块掉落插件奖励"
+  },
+  "BlockPlaceBy": {
+   "value": "Block.PlaceBy",
+   "cn": "🔵 方块被放置"
+  },
+  "BlockRemove": {
+   "value": "Block.Remove",
+   "cn": "🔵 方块移除"
+  },
+  "BlockTrigger": {
+   "value": "Block.Trigger",
+   "cn": "🔵 方块被触发"
+  },
+  "BluePrintBuildBegin": {
+   "value": "BluePrint.BuildBegin",
+   "cn": "🔵 蓝图开始建造"
+  },
+  "BuildActorSpawn": {
+   "value": "Build.ActorSpawn",
+   "cn": "🔵 建造角色生成"
+  },
+  "BuildBaseActorSpawn": {
+   "value": "Build.BaseActorSpawn",
+   "cn": "🔵 建造基地角色生成"
+  },
+  "BuildBaseZombieSpawn": {
+   "value": "Build.BaseZombieSpawn",
+   "cn": "🔵 建造基地僵尸生成"
+  },
+  "BuildPlace": {
+   "value": "Build.Place",
+   "cn": "🔵 建造放置"
+  },
+  "BuildReport": {
+   "value": "Build.Report",
+   "cn": "🔵 建造上报"
+  },
+  "BuildZombieSpawn": {
+   "value": "Build.ZombieSpawn",
+   "cn": "🔵 建造僵尸生成"
+  },
+  "CaptureAndUploadScreenshot": {
+   "value": "Game.CaptureAndUploadScreenshot",
+   "cn": "🔵 截图并上传"
+  },
+  "CheckSummoner": {
+   "value": "Summoner.CheckSummoner",
+   "cn": "🔵 召唤物检查"
+  },
+  "CityReport": {
+   "value": "City.Report",
+   "cn": "🔵 城池上报"
+  },
+  "ComputerSendOrderEvent": {
+   "value": "Computer.SendOrderEvent",
+   "cn": "🔵 计算机发送指令事件"
+  },
+  "CraftEnd": {
+   "value": "Craft.end",
+   "cn": "🔵 合成结束"
+  },
+  "DeveloperBuyItem": {
+   "value": "Developer.BuyItem",
+   "cn": "🔵 开发者商店购买道具"
+  },
+  "DropItemAreaIn": {
+   "value": "DropItem.AreaIn",
+   "cn": "🔵 掉落物进入区域"
+  },
+  "DropItemAreaOut": {
+   "value": "DropItem.AreaOut",
+   "cn": "🔵 掉落物离开区域"
+  },
+  "DropItemCollideToAreaObj": {
+   "value": "DropItem.CollideAreaObj",
+   "cn": "🔵 掉落物碰撞区域对象"
+  },
+  "DropItemCollideToDropItem": {
+   "value": "DropItem.CollideDropItem",
+   "cn": "🔵 掉落物碰撞掉落物"
+  },
+  "DropItemCollideToEntity": {
+   "value": "DropItem.CollideEntity",
+   "cn": "🔵 掉落物碰撞实体"
+  },
+  "DropItemCollideToMissile": {
+   "value": "DropItem.CollideMissile",
+   "cn": "🔵 掉落物碰撞抛射物"
+  },
+  "DropItemCollideToMob": {
+   "value": "DropItem.CollideMob",
+   "cn": "🔵 掉落物碰撞生物"
+  },
+  "DropItemCollideToPlayer": {
+   "value": "DropItem.CollidePlayer",
+   "cn": "🔵 掉落物碰撞玩家"
+  },
+  "DropItemPickup": {
+   "value": "DropItem.Pickup",
+   "cn": "🔵 掉落物被拾取"
+  },
+  "EntityAreaIn": {
+   "value": "Entity.AreaIn",
+   "cn": "🔵 实体进入区域"
+  },
+  "EntityAreaOut": {
+   "value": "Entity.AreaOut",
+   "cn": "🔵 实体离开区域"
+  },
+  "EntityCollideToAreaObj": {
+   "value": "Entity.CollideAreaObj",
+   "cn": "🔵 实体碰撞区域对象"
+  },
+  "EntityCollideToDropItem": {
+   "value": "Entity.CollideDropItem",
+   "cn": "🔵 实体碰撞掉落物"
+  },
+  "EntityCollideToEntity": {
+   "value": "Entity.CollideEntity",
+   "cn": "🔵 实体碰撞实体"
+  },
+  "EntityCollideToMissile": {
+   "value": "Entity.CollideMissile",
+   "cn": "🔵 实体碰撞抛射物"
+  },
+  "EntityCollideToMob": {
+   "value": "Entity.CollideMob",
+   "cn": "🔵 实体碰撞生物"
+  },
+  "EntityCollideToPlayer": {
+   "value": "Entity.CollidePlayer",
+   "cn": "🔵 实体碰撞玩家"
+  },
+  "EntityCreate": {
+   "value": "Entity.Create",
+   "cn": "🔵 实体创建"
+  },
+  "FurnaceBegin": {
+   "value": "Furnace.begin",
+   "cn": "🔵 熔炉开始"
+  },
+  "FurnaceEnd": {
+   "value": "Furnace.end",
+   "cn": "🔵 熔炉结束"
+  },
+  "GameAnyPlayerDefeat": {
+   "value": "Game.AnyPlayer.Defeat",
+   "cn": "🔵 任意玩家失败"
+  },
+  "GameAnyPlayerEnterGame": {
+   "value": "Game.AnyPlayer.EnterGame",
+   "cn": "🔵 任意玩家进入游戏"
+  },
+  "GameAnyPlayerLeaveGame": {
+   "value": "Game.AnyPlayer.LeaveGame",
+   "cn": "🔵 任意玩家离开游戏"
+  },
+  "GameAnyPlayerVictory": {
+   "value": "Game.AnyPlayer.Victory",
+   "cn": "🔵 任意玩家胜利"
+  },
+  "GameHour": {
+   "value": "Game.Hour",
+   "cn": "🔵 游戏整点"
+  },
+  "GameStart": {
+   "value": "GameStart",
+   "cn": "🔵 游戏开始"
+  },
+  "GroupWeatherChanged": {
+   "value": "GroupWeather.Changed",
+   "cn": "🔵 天气组变化"
+  },
+  "ItemAddDuration": {
+   "value": "Item.AddDuration",
+   "cn": "🔵 道具增加耐久"
+  },
+  "ItemCreate": {
+   "value": "Item.Create",
+   "cn": "🔵 道具创建"
+  },
+  "ItemDamage": {
+   "value": "Item.Damage",
+   "cn": "🔵 道具耐久减少"
+  },
+  "ItemDestroy": {
+   "value": "Item.Destroy",
+   "cn": "🔵 道具销毁"
+  },
+  "ItemDisappear": {
+   "value": "Item.Disappear",
+   "cn": "🔵 道具消失"
+  },
+  "ItemDiscardItem": {
+   "value": "Item.DiscardItem",
+   "cn": "🔵 道具被丢弃"
+  },
+  "ItemExpend": {
+   "value": "Item.expend",
+   "cn": "🔵 道具消耗"
+  },
+  "ItemPickup": {
+   "value": "Item.Pickup",
+   "cn": "🔵 道具被拾取"
+  },
+  "ItemTipsOpen": {
+   "value": "ItemTips.Open",
+   "cn": "🔵 道具提示打开"
+  },
+  "MainTaskCheck": {
+   "value": "MainTask.Check",
+   "cn": "🔵 主线任务检查"
+  },
+  "MainTaskGain": {
+   "value": "MainTask.Gain",
+   "cn": "🔵 主线任务达成"
+  },
+  "MiniMapIconClick": {
+   "value": "MiniMapIconClick",
+   "cn": "🔵 小地图图标点击"
+  },
+  "MinitimerChange": {
+   "value": "minitimer.change",
+   "cn": "🔵 小计时器变化"
+  },
+  "MissileAreaIn": {
+   "value": "Missile.AreaIn",
+   "cn": "🔵 抛射物进入区域"
+  },
+  "MissileAreaOut": {
+   "value": "Missile.AreaOut",
+   "cn": "🔵 抛射物离开区域"
+  },
+  "MissileCollideToAreaObj": {
+   "value": "Missile.CollideAreaObj",
+   "cn": "🔵 抛射物碰撞区域对象"
+  },
+  "MissileCollideToDropItem": {
+   "value": "Missile.CollideDropItem",
+   "cn": "🔵 抛射物碰撞掉落物"
+  },
+  "MissileCollideToEntity": {
+   "value": "Missile.CollideEntity",
+   "cn": "🔵 抛射物碰撞实体"
+  },
+  "MissileCollideToMissile": {
+   "value": "Missile.CollideMissile",
+   "cn": "🔵 抛射物碰撞抛射物"
+  },
+  "MissileCollideToMob": {
+   "value": "Missile.CollideMob",
+   "cn": "🔵 抛射物碰撞生物"
+  },
+  "MissileCollideToPlayer": {
+   "value": "Missile.CollidePlayer",
+   "cn": "🔵 抛射物碰撞玩家"
+  },
+  "MissileCreate": {
+   "value": "Missile.Create",
+   "cn": "🔵 抛射物创建"
+  },
+  "MobAddBuff": {
+   "value": "Actor.AddBuff",
+   "cn": "🔵 生物添加 Buff"
+  },
+  "MobAreaIn": {
+   "value": "Actor.AreaIn",
+   "cn": "🔵 生物进入区域"
+  },
+  "MobAreaOut": {
+   "value": "Actor.AreaOut",
+   "cn": "🔵 生物离开区域"
+  },
+  "MobAttack": {
+   "value": "Actor.Attack",
+   "cn": "🔵 生物攻击"
+  },
+  "MobAttackHit": {
+   "value": "Actor.AttackHit",
+   "cn": "🔵 生物攻击命中"
+  },
+  "MobAttrStateChange": {
+   "value": "Mob.AttrStateChange",
+   "cn": "🔵 生物属性状态变化"
+  },
+  "MobBeClick": {
+   "value": "Actor.ClickActor",
+   "cn": "🔵 生物被点击"
+  },
+  "MobBeHurt": {
+   "value": "Actor.BeHurt",
+   "cn": "🔵 生物被伤害"
+  },
+  "MobBeInteract": {
+   "value": "Mob.BeInteract",
+   "cn": "🔵 生物被交互"
+  },
+  "MobBeat": {
+   "value": "Actor.Beat",
+   "cn": "🔵 生物受击"
+  },
+  "MobChangeAttr": {
+   "value": "Actor.ChangeAttr",
+   "cn": "🔵 生物属性改变"
+  },
+  "MobChangeMotion": {
+   "value": "Actor.ChangeMotion",
+   "cn": "🔵 生物动作改变"
+  },
+  "MobCollide": {
+   "value": "Actor.Collide.Begin",
+   "cn": "🔵 生物碰撞"
+  },
+  "MobCollideToAreaObj": {
+   "value": "Mob.CollideAreaObj",
+   "cn": "🔵 生物碰撞区域对象"
+  },
+  "MobCollideToDropItem": {
+   "value": "Mob.CollideDropItem",
+   "cn": "🔵 生物碰撞掉落物"
+  },
+  "MobCollideToEntity": {
+   "value": "Mob.CollideEntity",
+   "cn": "🔵 生物碰撞实体"
+  },
+  "MobCollideToMissile": {
+   "value": "Mob.CollideMissile",
+   "cn": "🔵 生物碰撞抛射物"
+  },
+  "MobCollideToMob": {
+   "value": "Mob.CollideMob",
+   "cn": "🔵 生物碰撞生物"
+  },
+  "MobCollideToPlayer": {
+   "value": "Mob.CollidePlayer",
+   "cn": "🔵 生物碰撞玩家"
+  },
+  "MobCreate": {
+   "value": "Actor.Create",
+   "cn": "🔵 生物创建"
+  },
+  "MobDamage": {
+   "value": "Actor.Damage",
+   "cn": "🔵 生物受到伤害"
+  },
+  "MobDie": {
+   "value": "Actor.Die",
+   "cn": "🔵 生物死亡"
+  },
+  "MobDismountActor": {
+   "value": "Actor.DismountActor",
+   "cn": "🔵 生物下坐骑"
+  },
+  "MobModelChange": {
+   "value": "Mob.ModelChange",
+   "cn": "🔵 生物模型改变"
+  },
+  "MobMotionStateChange": {
+   "value": "Mob.MotionStateChange",
+   "cn": "🔵 生物动作状态变化"
+  },
+  "MobMountActor": {
+   "value": "Actor.MountActor",
+   "cn": "🔵 生物骑乘角色"
+  },
+  "MobProjectileHit": {
+   "value": "Actor.Projectile.Hit",
+   "cn": "🔵 生物投掷物命中"
+  },
+  "MobRemoveBuff": {
+   "value": "Actor.RemoveBuff",
+   "cn": "🔵 生物移除 Buff"
+  },
+  "ObjBeTouched": {
+   "value": "Obj.BeTouched",
+   "cn": "🔵 对象被触摸"
+  },
+  "ObsBluePrintBuildBegin": {
+   "value": "ObsBluePrint.BuildBegin",
+   "cn": "🔵 个人蓝图开始建造"
+  },
+  "ObsBluePrintBuildEnd": {
+   "value": "ObsBluePrint.BuildEnd",
+   "cn": "🔵 个人蓝图建造结束"
+  },
+  "ObsBluePrintLoaded": {
+   "value": "ObsBluePrint.Loaded",
+   "cn": "🔵 个人蓝图加载完成"
+  },
+  "ObsBluePrintUnLoaded": {
+   "value": "ObsBluePrint.UnLoaded",
+   "cn": "🔵 个人蓝图卸载"
+  },
+  "ParticleEntityOnCreate": {
+   "value": "Particle.Entity.OnCreate",
+   "cn": "🔵 粒子实体创建"
+  },
+  "ParticleItemOnCreate": {
+   "value": "Particle.Item.OnCreate",
+   "cn": "🔵 粒子道具创建"
+  },
+  "ParticleMobOnCreate": {
+   "value": "Particle.Mob.OnCreate",
+   "cn": "🔵 粒子生物创建"
+  },
+  "ParticleObjectOnCreate": {
+   "value": "Particle.Object.OnCreate",
+   "cn": "🔵 粒子对象创建"
+  },
+  "ParticlePlayerOnCreate": {
+   "value": "Particle.Player.OnCreate",
+   "cn": "🔵 粒子玩家创建"
+  },
+  "ParticlePosOnCreate": {
+   "value": "Particle.Pos.OnCreate",
+   "cn": "🔵 粒子坐标创建"
+  },
+  "ParticleProjectileOnCreate": {
+   "value": "Particle.Projectile.OnCreate",
+   "cn": "🔵 粒子投掷物创建"
+  },
+  "PayMapShopOrder": {
+   "value": "Game.PayMapShopOrder",
+   "cn": "🔵 地图商店订单支付"
+  },
+  "PlanetCreated": {
+   "value": "Planet.Created",
+   "cn": "🔵 星球创建"
+  },
+  "PlayerAddBuff": {
+   "value": "Player.AddBuff",
+   "cn": "🔵 玩家添加 Buff"
+  },
+  "PlayerAddItem": {
+   "value": "Player.AddItem",
+   "cn": "🔵 玩家获得道具"
+  },
+  "PlayerAnimFinish": {
+   "value": "Player.AnimFinish",
+   "cn": "🔵 玩家动画播放完成"
+  },
+  "PlayerAreaIn": {
+   "value": "Player.AreaIn",
+   "cn": "🔵 玩家进入区域"
+  },
+  "PlayerAreaOut": {
+   "value": "Player.AreaOut",
+   "cn": "🔵 玩家离开区域"
+  },
+  "PlayerAttack": {
+   "value": "Player.Attack",
+   "cn": "🔵 玩家攻击"
+  },
+  "PlayerAttackHit": {
+   "value": "Player.AttackHit",
+   "cn": "🔵 玩家攻击命中"
+  },
+  "PlayerAttrStateChange": {
+   "value": "Player.AttrStateChange",
+   "cn": "🔵 玩家属性状态变化"
+  },
+  "PlayerBackPackAddItem": {
+   "value": "Player.BackPackAddItem",
+   "cn": "🔵 玩家背包添加道具"
+  },
+  "PlayerBackPackChange": {
+   "value": "Player.BackPackChange",
+   "cn": "🔵 玩家背包变化"
+  },
+  "PlayerBackPackRemItem": {
+   "value": "Player.BackPackRemItem",
+   "cn": "🔵 玩家背包移除道具"
+  },
+  "PlayerBeHurt": {
+   "value": "Player.BeHurt",
+   "cn": "🔵 玩家被伤害"
+  },
+  "PlayerChangeAttr": {
+   "value": "Player.ChangeAttr",
+   "cn": "🔵 玩家属性改变"
+  },
+  "PlayerChangeCoin": {
+   "value": "Player.ChangeCoin",
+   "cn": "🔵 玩家货币变化"
+  },
+  "PlayerChargeItemBegin": {
+   "value": "Player.ChargeItem.Begin",
+   "cn": "🔵 玩家开始蓄力道具"
+  },
+  "PlayerChargeItemEnd": {
+   "value": "Player.ChargeItem.End",
+   "cn": "🔵 玩家蓄力道具结束"
+  },
+  "PlayerClickActor": {
+   "value": "Player.ClickActor",
+   "cn": "🔵 玩家点击角色"
+  },
+  "PlayerClickBlock": {
+   "value": "Player.ClickBlock",
+   "cn": "🔵 玩家点击方块"
+  },
+  "PlayerClickDropItem": {
+   "value": "Player.ClickDropItem",
+   "cn": "🔵 玩家点击掉落物"
+  },
+  "PlayerClickEntity": {
+   "value": "Player.ClickEntity",
+   "cn": "🔵 玩家点击实体"
+  },
+  "PlayerClickMob": {
+   "value": "Player.ClickMob",
+   "cn": "🔵 玩家点击生物"
+  },
+  "PlayerClickPlayer": {
+   "value": "Player.ClickPlayer",
+   "cn": "🔵 玩家点击玩家"
+  },
+  "PlayerClickProjectile": {
+   "value": "Player.ClickProjectile",
+   "cn": "🔵 玩家点击投掷物"
+  },
+  "PlayerCloseInnerView": {
+   "value": "Player.CloseInnerView",
+   "cn": "🔵 玩家关闭内嵌界面"
+  },
+  "PlayerCollide": {
+   "value": "Player.Collide.Begin",
+   "cn": "🔵 玩家碰撞"
+  },
+  "PlayerCollideToAreaObj": {
+   "value": "Player.CollideAreaObj",
+   "cn": "🔵 玩家碰撞区域对象"
+  },
+  "PlayerCollideToDropItem": {
+   "value": "Player.CollideDropItem",
+   "cn": "🔵 玩家碰撞掉落物"
+  },
+  "PlayerCollideToEntity": {
+   "value": "Player.CollideEntity",
+   "cn": "🔵 玩家碰撞实体"
+  },
+  "PlayerCollideToMissile": {
+   "value": "Player.CollideMissile",
+   "cn": "🔵 玩家碰撞抛射物"
+  },
+  "PlayerCollideToMob": {
+   "value": "Player.CollideMob",
+   "cn": "🔵 玩家碰撞生物"
+  },
+  "PlayerCollideToPlayer": {
+   "value": "Player.CollidePlayer",
+   "cn": "🔵 玩家碰撞玩家"
+  },
+  "PlayerConsumeItem": {
+   "value": "Player.ConsumeItem",
+   "cn": "🔵 玩家消耗道具"
+  },
+  "PlayerDamageActor": {
+   "value": "Player.DamageActor",
+   "cn": "🔵 玩家伤害角色"
+  },
+  "PlayerDefeatActor": {
+   "value": "Player.DefeatActor",
+   "cn": "🔵 玩家击败角色"
+  },
+  "PlayerDie": {
+   "value": "Player.Die",
+   "cn": "🔵 玩家死亡"
+  },
+  "PlayerDiscardItem": {
+   "value": "Player.DiscardItem",
+   "cn": "🔵 玩家丢弃道具"
+  },
+  "PlayerDismountActor": {
+   "value": "Player.DismountActor",
+   "cn": "🔵 玩家下坐骑"
+  },
+  "PlayerEnterPlanet": {
+   "value": "Player.EnterPlanet",
+   "cn": "🔵 玩家进入星球"
+  },
+  "PlayerEquipAddItem": {
+   "value": "Player.EquipAddItem",
+   "cn": "🔵 玩家装备栏添加道具"
+  },
+  "PlayerEquipChange": {
+   "value": "Player.EquipChange",
+   "cn": "🔵 玩家装备变化"
+  },
+  "PlayerEquipOff": {
+   "value": "Player.EquipOff",
+   "cn": "🔵 玩家卸下装备"
+  },
+  "PlayerEquipOn": {
+   "value": "Player.EquipOn",
+   "cn": "🔵 玩家穿戴装备"
+  },
+  "PlayerEquipRemItem": {
+   "value": "Player.EquipRemItem",
+   "cn": "🔵 玩家装备栏移除道具"
+  },
+  "PlayerGunAction": {
+   "value": "Player.GunAction",
+   "cn": "🔵 玩家枪械动作"
+  },
+  "PlayerInputContent": {
+   "value": "Player.InputContent",
+   "cn": "🔵 玩家输入内容"
+  },
+  "PlayerInputKeyClick": {
+   "value": "Player.InputKeyClick",
+   "cn": "🔵 玩家按键点击"
+  },
+  "PlayerInputKeyDown": {
+   "value": "Player.InputKeyDown",
+   "cn": "🔵 玩家按键按下"
+  },
+  "PlayerInputKeyOnPress": {
+   "value": "Player.InputKeyOnPress",
+   "cn": "🔵 玩家按键按住"
+  },
+  "PlayerInputKeyUp": {
+   "value": "Player.InputKeyUp",
+   "cn": "🔵 玩家按键抬起"
+  },
+  "PlayerInvateFriend": {
+   "value": "Player.InvateFriend",
+   "cn": "🔵 玩家邀请好友"
+  },
+  "PlayerLeavePlanet": {
+   "value": "Player.LeavePlanet",
+   "cn": "🔵 玩家离开星球"
+  },
+  "PlayerLevelModelUpgrade": {
+   "value": "Player.LevelModelUpgrade",
+   "cn": "🔵 玩家等级模型升级"
+  },
+  "PlayerModelChange": {
+   "value": "Player.ModelChange",
+   "cn": "🔵 玩家模型改变"
+  },
+  "PlayerMotionStateChange": {
+   "value": "Player.MotionStateChange",
+   "cn": "🔵 玩家动作状态变化"
+  },
+  "PlayerMotionStateChangeEnd": {
+   "value": "Player.MotionStateChangeEnd",
+   "cn": "🔵 玩家动作状态变化结束"
+  },
+  "PlayerMountActor": {
+   "value": "Player.MountActor",
+   "cn": "🔵 玩家骑乘角色"
+  },
+  "PlayerMoveOneBlockSize": {
+   "value": "Player.MoveOneBlockSize",
+   "cn": "🔵 玩家移动一格"
+  },
+  "PlayerNewInputContent": {
+   "value": "Player.NewInputContent",
+   "cn": "🔵 玩家新输入内容"
+  },
+  "PlayerOpenInnerView": {
+   "value": "Player.OpenInnerView",
+   "cn": "🔵 玩家打开内嵌界面"
+  },
+  "PlayerPickUpItem": {
+   "value": "Player.PickUpItem",
+   "cn": "🔵 玩家拾取道具"
+  },
+  "PlayerPlayAction": {
+   "value": "Player.PlayAction",
+   "cn": "🔵 玩家播放动作"
+  },
+  "PlayerRemoveBuff": {
+   "value": "Player.RemoveBuff",
+   "cn": "🔵 玩家移除 Buff"
+  },
+  "PlayerRevive": {
+   "value": "Player.Revive",
+   "cn": "🔵 玩家复活"
+  },
+  "PlayerSaveSkinSeat": {
+   "value": "Player.SaveSkinSeat",
+   "cn": "🔵 玩家保存皮肤座位"
+  },
+  "PlayerSelectShortcut": {
+   "value": "Player.SelectShortcut",
+   "cn": "🔵 玩家切换快捷栏"
+  },
+  "PlayerShortcutAddItem": {
+   "value": "Player.ShortcutAddItem",
+   "cn": "🔵 玩家快捷栏添加道具"
+  },
+  "PlayerShortcutChange": {
+   "value": "Player.ShortcutChange",
+   "cn": "🔵 玩家快捷栏变化"
+  },
+  "PlayerShortcutRemItem": {
+   "value": "Player.ShortcutRemItem",
+   "cn": "🔵 玩家快捷栏移除道具"
+  },
+  "PlayerTouchBlock": {
+   "value": "Player.TouchBlock",
+   "cn": "🔵 玩家触摸方块"
+  },
+  "PlayerTouchObj": {
+   "value": "Player.TouchObj",
+   "cn": "🔵 玩家触摸对象"
+  },
+  "PlayerUseBullet": {
+   "value": "Player.UseBullet",
+   "cn": "🟡 玩家使用子弹"
+  },
+  "PlayerUseGiftPack": {
+   "value": "Player.UseGiftPack",
+   "cn": "🔵 玩家使用礼包"
+  },
+  "PlayerUseItem": {
+   "value": "Player.UseItem",
+   "cn": "🔵 玩家使用道具"
+  },
+  "PlotBegin": {
+   "value": "Plot.begin",
+   "cn": "🔵 剧情开始"
+  },
+  "PlotEnd": {
+   "value": "Plot.end",
+   "cn": "🔵 剧情结束"
+  },
+  "ProjectileHitAreaObj": {
+   "value": "Projectile.Hit.AreaObj",
+   "cn": "🔵 投掷物击中区域对象"
+  },
+  "ProjectileHitBlock": {
+   "value": "Projectile.Hit.Block",
+   "cn": "🔵 投掷物击中方块"
+  },
+  "ProjectileHitEntity": {
+   "value": "Projectile.Hit.Entity",
+   "cn": "🔵 投掷物击中实体"
+  },
+  "ProjectileHitItem": {
+   "value": "Projectile.Hit.Item",
+   "cn": "🔵 投掷物击中道具"
+  },
+  "ProjectileHitMob": {
+   "value": "Projectile.Hit.Mob",
+   "cn": "🔵 投掷物击中生物"
+  },
+  "ProjectileHitPlayer": {
+   "value": "Projectile.Hit.Player",
+   "cn": "🔵 投掷物击中玩家"
+  },
+  "ProjectileHitProj": {
+   "value": "Projectile.Hit.Proj",
+   "cn": "🔵 投掷物击中投掷物"
+  },
+  "QQMusicPlayBegin": {
+   "value": "QQMusic.PlayBegin",
+   "cn": "🔵 QQ 音乐开始播放"
+  },
+  "TLEventActorSpawn": {
+   "value": "TLFrameEvent.ActorSpawn",
+   "cn": "🔵 时间轴事件角色生成"
+  },
+  "TaskUpdate": {
+   "value": "Task.Update",
+   "cn": "🔵 任务更新"
+  },
+  "TeleportMatchRsp": {
+   "value": "CloudTeleport.MacthRsp",
+   "cn": "🔵 云传送匹配响应"
+  },
+  "TimelineStart": {
+   "value": "Timeline.Start",
+   "cn": "🔵 时间轴开始"
+  },
+  "TimelineStop": {
+   "value": "Timeline.Stop",
+   "cn": "🔵 时间轴停止"
+  },
+  "UIBtnClick": {
+   "value": "UI.Button.Click",
+   "cn": "🔵 界面按钮点击（旧）"
+  },
+  "UIButtonClick": {
+   "value": "UI.Button.NewClick",
+   "cn": "🔵 界面按钮点击"
+  },
+  "UIButtonLongPress": {
+   "value": "UI.Button.LongPress",
+   "cn": "🔵 界面按钮长按"
+  },
+  "UIButtonTouchBegin": {
+   "value": "UI.Button.TouchBegin",
+   "cn": "🔵 界面按钮触摸开始"
+  },
+  "UIButtonTouchEnd": {
+   "value": "UI.Button.TouchEnd",
+   "cn": "🔵 界面按钮触摸结束"
+  },
+  "UIContainerActivity": {
+   "value": "UI.Container.Activity",
+   "cn": "🔵 界面容器激活"
+  },
+  "UIContainerPress": {
+   "value": "UI.Container.Press",
+   "cn": "🔵 界面容器按下"
+  },
+  "UIContainerRelease": {
+   "value": "UI.Container.Release",
+   "cn": "🔵 界面容器释放"
+  },
+  "UIGLoader3DLongPress": {
+   "value": "UI.GLoader3D.LongPress",
+   "cn": "🔵 3D 装载器长按"
+  },
+  "UIGLoader3DTouchBegin": {
+   "value": "UI.GLoader3D.TouchBegin",
+   "cn": "🔵 3D 装载器触摸开始"
+  },
+  "UIGLoader3DTouchClick": {
+   "value": "UI.GLoader3D.NewClick",
+   "cn": "🔵 3D 装载器点击"
+  },
+  "UIGLoader3DTouchEnd": {
+   "value": "UI.GLoader3D.TouchEnd",
+   "cn": "🔵 3D 装载器触摸结束"
+  },
+  "UIGridClick": {
+   "value": "UI.Grid.Click",
+   "cn": "🔵 界面格子点击"
+  },
+  "UIHide": {
+   "value": "UI.Hide",
+   "cn": "🔵 界面隐藏"
+  },
+  "UILostFocus": {
+   "value": "UI.LostFocus",
+   "cn": "🔵 界面失去焦点"
+  },
+  "UIScrollPaneScrollEnd": {
+   "value": "UI.ScrollPane.ScrollEnd",
+   "cn": "🔵 滚动面板滚动结束"
+  },
+  "UIScrollPaneTouchBegin": {
+   "value": "UI.ScrollPane.TouchBegin",
+   "cn": "🔵 滚动面板触摸开始"
+  },
+  "UIScrollPaneTouchEnd": {
+   "value": "UI.ScrollPane.TouchEnd",
+   "cn": "🔵 滚动面板触摸结束"
+  },
+  "UIShow": {
+   "value": "UI.Show",
+   "cn": "🔵 界面显示"
+  },
+  "UISpineComplete": {
+   "value": "UI.SpineComplete",
+   "cn": "🔵 界面骨骼动画完成"
+  },
+  "WeatherChanged": {
+   "value": "Weather.Changed",
+   "cn": "🔵 天气变化"
+  }
+ }
+}
